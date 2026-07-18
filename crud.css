@@ -1,0 +1,88 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: sans-serif;
+}
+
+.container {
+  background-color: rgb(13, 202, 240);
+  width: 70%;
+  text-align: center;
+  /* height: 100vh; */
+  margin: 20px auto;
+  border-radius: 5px;
+  padding: 10px;
+}
+
+input,
+textarea {
+  width: 100%;
+  margin: 10px 0px;
+  padding: 20px;
+  border-radius: 3px;
+  border: none;
+  outline: none;
+}
+
+textarea {
+  resize: vertical;
+  height: 100px;
+}
+
+input:focus,
+textarea:focus {
+  outline: 2px solid blue;
+}
+
+.upload {
+  background-color: #4588eb;
+  color: white;
+  border-radius: 5px;
+  padding: 10px 20px;
+  display: inline-block;
+}
+
+.addProduct {
+  background-color: yellow;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  margin: 20px;
+}
+
+.search {
+  border: 2px solid rgb(13, 202, 240);
+  box-shadow: 0px 0px 10px rgb(117, 209, 209);
+  width: 40%;
+  margin: auto;
+  display: block;
+}
+
+table {
+  width: 100%;
+  text-align: center;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  border-collapse: collapse;
+}
+
+td {
+  border: 1px solid #0dcaf0d5;
+}
+
+.hide {
+  display: none;
+}
+
+.updateProduct {
+  padding: 5px 20px;
+  border-radius: 5px;
+  border: none;
+  background-color: rgb(127, 242, 127);
+
+  margin: 10px 0px;
+}
